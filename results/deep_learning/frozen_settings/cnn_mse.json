@@ -1,0 +1,21 @@
+{
+  "architecture": "cnn",
+  "loss": "mse",
+  "seed": 42,
+  "config": {
+    "channels": [
+      8,
+      12
+    ],
+    "kernels": [
+      5,
+      5
+    ],
+    "dropout": 0.1,
+    "learning_rate": 0.002
+  },
+  "epochs": 1,
+  "validation_mae": 0.7983048558235168,
+  "batch_size": 4096,
+  "scheduler_epochs": 8
+}

@@ -1,0 +1,21 @@
+{
+  "architecture": "cnn",
+  "loss": "poisson_nll",
+  "seed": 42,
+  "config": {
+    "channels": [
+      12,
+      16
+    ],
+    "kernels": [
+      7,
+      5
+    ],
+    "dropout": 0.2,
+    "learning_rate": 0.001
+  },
+  "epochs": 1,
+  "validation_mae": 0.8043150305747986,
+  "batch_size": 4096,
+  "scheduler_epochs": 8
+}

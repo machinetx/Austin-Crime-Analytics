@@ -1,0 +1,18 @@
+{
+  "architecture": "mlp",
+  "loss": "poisson_nll",
+  "seed": 42,
+  "config": {
+    "hidden": [
+      48,
+      24
+    ],
+    "embedding": 8,
+    "dropout": 0.1,
+    "learning_rate": 0.002
+  },
+  "epochs": 4,
+  "validation_mae": 0.8048424124717712,
+  "batch_size": 4096,
+  "scheduler_epochs": 8
+}

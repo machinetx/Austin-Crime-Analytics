@@ -1,0 +1,3 @@
+scenario,rule,eligible_cbgs,cbg_week_rows,complete_cbg_week_rows,zero_count_rows,complete_zero_count_rows,unverified_coverage_rows,eligible_cbgs_without_target_events,target_records,cross_boundary_target_records,initial_partial_week_records,temporal_target_records,missing_cbg_records,unmatched_cbg_records,matched_outside_rule_records
+A,representative_point_inside,603,676566,675963,319825,319488,0,0,816244,58662,555,855075,15080,0,23751
+B,positive_area_intersection,692,776424,775732,405528,405107,0,9,839653,82071,561,855075,15080,0,342

@@ -1,0 +1,3 @@
+candidate,validation_mae,epochs,architecture,loss,config,validation_trace,seed,device,seconds,peak_rss_mib
+2,0.8043150305747986,1,cnn,poisson_nll,"{""channels"": [12, 16], ""kernels"": [7, 5], ""dropout"": 0.2, ""learning_rate"": 0.001}","[0.8043150305747986, 0.8074333667755127, 0.808196485042572]",42,cuda,2.4025903000001563,2190.3671875
+1,0.8054128289222717,4,cnn,poisson_nll,"{""channels"": [8, 12], ""kernels"": [5, 5], ""dropout"": 0.1, ""learning_rate"": 0.002}","[0.817341148853302, 0.8073059320449829, 0.8088566660881042, 0.8054128289222717, 0.8122931122779846, 0.8101418614387512]",42,cuda,4.739056300008087,2190.3359375

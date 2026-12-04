@@ -1,0 +1,18 @@
+{
+  "architecture": "mlp",
+  "loss": "mse",
+  "seed": 42,
+  "config": {
+    "hidden": [
+      96,
+      48
+    ],
+    "embedding": 12,
+    "dropout": 0.2,
+    "learning_rate": 0.001
+  },
+  "epochs": 1,
+  "validation_mae": 0.8020712733268738,
+  "batch_size": 4096,
+  "scheduler_epochs": 8
+}
