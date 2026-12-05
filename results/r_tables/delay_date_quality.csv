@@ -1,0 +1,5 @@
+category,archive_target_rows,missing_occurrence_date,invalid_occurrence_date,missing_report_date_archive,invalid_report_date_archive,study_target_rows,missing_report_date_study,invalid_report_date_study,missing_timestamp_study,invalid_timestamp_study,timestamp_date_disagreements_study,reported_after_study_end
+Theft,689781,0,0,0,0,638350,0,0,7,0,46,1068
+Burglary,140192,0,0,0,0,131121,0,0,0,0,4,201
+Auto Theft,71894,0,0,0,0,62434,0,0,1,0,5,58
+Robbery,24997,0,0,0,0,23170,0,0,0,0,0,2

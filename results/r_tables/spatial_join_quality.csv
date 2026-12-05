@@ -1,0 +1,17 @@
+category,geography_status,reported_incidents
+Theft,Missing CBG,11722
+Theft,Official CBG outside Scenario A,17559
+Theft,Scenario A,609069
+Theft,Unmatched CBG,0
+Burglary,Missing CBG,1974
+Burglary,Official CBG outside Scenario A,3968
+Burglary,Scenario A,125179
+Burglary,Unmatched CBG,0
+Auto Theft,Missing CBG,876
+Auto Theft,Official CBG outside Scenario A,1845
+Auto Theft,Scenario A,59713
+Auto Theft,Unmatched CBG,0
+Robbery,Missing CBG,508
+Robbery,Official CBG outside Scenario A,379
+Robbery,Scenario A,22283
+Robbery,Unmatched CBG,0

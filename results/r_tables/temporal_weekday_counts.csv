@@ -1,0 +1,29 @@
+category,weekday,reported_incidents
+Theft,Monday,91563
+Theft,Tuesday,89395
+Theft,Wednesday,91313
+Theft,Thursday,89680
+Theft,Friday,96505
+Theft,Saturday,93245
+Theft,Sunday,86649
+Burglary,Monday,20386
+Burglary,Tuesday,19215
+Burglary,Wednesday,19382
+Burglary,Thursday,19232
+Burglary,Friday,21356
+Burglary,Saturday,16535
+Burglary,Sunday,15015
+Auto Theft,Monday,9254
+Auto Theft,Tuesday,8562
+Auto Theft,Wednesday,8540
+Auto Theft,Thursday,8674
+Auto Theft,Friday,9072
+Auto Theft,Saturday,9407
+Auto Theft,Sunday,8925
+Robbery,Monday,3270
+Robbery,Tuesday,2909
+Robbery,Wednesday,3005
+Robbery,Thursday,2915
+Robbery,Friday,3244
+Robbery,Saturday,3876
+Robbery,Sunday,3951

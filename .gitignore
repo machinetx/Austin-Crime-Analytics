@@ -59,3 +59,9 @@ credentials*.json
 secrets*.json
 .DS_Store
 Thumbs.db
+
+# Local R runtime and package caches
+/.r-env/
+/.r-env-cache/
+.Rhistory
+.RData

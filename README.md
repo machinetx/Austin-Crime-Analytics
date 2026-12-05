@@ -89,6 +89,12 @@ Primary cohort: Scenario A with 180-day maturity, July 6, 2020 through June 24, 
 
 </details>
 
+## R Exploratory Data Analysis and Spatial Visualization
+
+The R module complements the Python modeling pipeline with reporting-delay analysis, temporal patterns and maps of reported incidents across the 603 Scenario A Census Block Groups. Run `Rscript --vanilla r/run_all.R` from the project root after installing the R packages and locating the archived inputs. [R setup and reproduction](r/README.md) · [Visualization appendix](reports/r_visualization_appendix.md)
+
+[Reporting delay ECDF](results/r_figures/delay_ecdf.png) · [Occurrence hour and weekday](results/r_figures/temporal_hour_weekday.png) · [Scenario A incident counts](results/r_figures/spatial_all.png) · [Historical spatial comparison](results/r_figures/spatial_historical.png)
+
 ## Repository structure
 
 ```text

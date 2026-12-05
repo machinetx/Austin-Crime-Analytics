@@ -1,0 +1,17 @@
+category,timestamp_status,reported_incidents
+Theft,Date disagrees with Occurred Date,46
+Theft,Invalid,0
+Theft,Missing,7
+Theft,Usable,638297
+Burglary,Date disagrees with Occurred Date,4
+Burglary,Invalid,0
+Burglary,Missing,0
+Burglary,Usable,131117
+Auto Theft,Date disagrees with Occurred Date,5
+Auto Theft,Invalid,0
+Auto Theft,Missing,1
+Auto Theft,Usable,62428
+Robbery,Date disagrees with Occurred Date,0
+Robbery,Invalid,0
+Robbery,Missing,0
+Robbery,Usable,23170

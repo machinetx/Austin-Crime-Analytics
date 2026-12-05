@@ -1,0 +1,673 @@
+category,weekday,hour,reported_incidents
+Theft,Monday,0,5705
+Theft,Monday,1,2427
+Theft,Monday,2,2233
+Theft,Monday,3,1766
+Theft,Monday,4,1176
+Theft,Monday,5,1024
+Theft,Monday,6,1231
+Theft,Monday,7,2029
+Theft,Monday,8,3124
+Theft,Monday,9,2717
+Theft,Monday,10,3257
+Theft,Monday,11,3247
+Theft,Monday,12,7297
+Theft,Monday,13,3861
+Theft,Monday,14,4225
+Theft,Monday,15,4447
+Theft,Monday,16,4708
+Theft,Monday,17,5580
+Theft,Monday,18,6155
+Theft,Monday,19,5588
+Theft,Monday,20,5594
+Theft,Monday,21,5058
+Theft,Monday,22,5283
+Theft,Monday,23,3822
+Theft,Tuesday,0,5090
+Theft,Tuesday,1,2214
+Theft,Tuesday,2,2011
+Theft,Tuesday,3,1487
+Theft,Tuesday,4,1139
+Theft,Tuesday,5,990
+Theft,Tuesday,6,1235
+Theft,Tuesday,7,1814
+Theft,Tuesday,8,2688
+Theft,Tuesday,9,2476
+Theft,Tuesday,10,3002
+Theft,Tuesday,11,3159
+Theft,Tuesday,12,6865
+Theft,Tuesday,13,3858
+Theft,Tuesday,14,4250
+Theft,Tuesday,15,4462
+Theft,Tuesday,16,4579
+Theft,Tuesday,17,5672
+Theft,Tuesday,18,6279
+Theft,Tuesday,19,5685
+Theft,Tuesday,20,5814
+Theft,Tuesday,21,5307
+Theft,Tuesday,22,5413
+Theft,Tuesday,23,3902
+Theft,Wednesday,0,5299
+Theft,Wednesday,1,2295
+Theft,Wednesday,2,2139
+Theft,Wednesday,3,1571
+Theft,Wednesday,4,1168
+Theft,Wednesday,5,1008
+Theft,Wednesday,6,1188
+Theft,Wednesday,7,1921
+Theft,Wednesday,8,2788
+Theft,Wednesday,9,2700
+Theft,Wednesday,10,3079
+Theft,Wednesday,11,3145
+Theft,Wednesday,12,7186
+Theft,Wednesday,13,3912
+Theft,Wednesday,14,4378
+Theft,Wednesday,15,4416
+Theft,Wednesday,16,4703
+Theft,Wednesday,17,5641
+Theft,Wednesday,18,6269
+Theft,Wednesday,19,5743
+Theft,Wednesday,20,5865
+Theft,Wednesday,21,5294
+Theft,Wednesday,22,5538
+Theft,Wednesday,23,4060
+Theft,Thursday,0,5321
+Theft,Thursday,1,2315
+Theft,Thursday,2,2210
+Theft,Thursday,3,1615
+Theft,Thursday,4,1126
+Theft,Thursday,5,1005
+Theft,Thursday,6,1193
+Theft,Thursday,7,1769
+Theft,Thursday,8,2729
+Theft,Thursday,9,2477
+Theft,Thursday,10,3084
+Theft,Thursday,11,3232
+Theft,Thursday,12,7008
+Theft,Thursday,13,3978
+Theft,Thursday,14,4131
+Theft,Thursday,15,4348
+Theft,Thursday,16,4604
+Theft,Thursday,17,5432
+Theft,Thursday,18,6031
+Theft,Thursday,19,5470
+Theft,Thursday,20,5496
+Theft,Thursday,21,5271
+Theft,Thursday,22,5552
+Theft,Thursday,23,4277
+Theft,Friday,0,6132
+Theft,Friday,1,2877
+Theft,Friday,2,2647
+Theft,Friday,3,1846
+Theft,Friday,4,1155
+Theft,Friday,5,992
+Theft,Friday,6,1256
+Theft,Friday,7,1756
+Theft,Friday,8,2912
+Theft,Friday,9,2609
+Theft,Friday,10,3209
+Theft,Friday,11,3373
+Theft,Friday,12,7866
+Theft,Friday,13,4323
+Theft,Friday,14,4798
+Theft,Friday,15,4898
+Theft,Friday,16,5059
+Theft,Friday,17,6560
+Theft,Friday,18,6186
+Theft,Friday,19,5424
+Theft,Friday,20,5536
+Theft,Friday,21,4949
+Theft,Friday,22,5366
+Theft,Friday,23,4768
+Theft,Saturday,0,6238
+Theft,Saturday,1,3770
+Theft,Saturday,2,3310
+Theft,Saturday,3,2261
+Theft,Saturday,4,1442
+Theft,Saturday,5,1030
+Theft,Saturday,6,989
+Theft,Saturday,7,1201
+Theft,Saturday,8,2234
+Theft,Saturday,9,2285
+Theft,Saturday,10,3154
+Theft,Saturday,11,3306
+Theft,Saturday,12,7070
+Theft,Saturday,13,3861
+Theft,Saturday,14,4522
+Theft,Saturday,15,4892
+Theft,Saturday,16,5031
+Theft,Saturday,17,5363
+Theft,Saturday,18,5499
+Theft,Saturday,19,5026
+Theft,Saturday,20,5437
+Theft,Saturday,21,4815
+Theft,Saturday,22,5424
+Theft,Saturday,23,5079
+Theft,Sunday,0,6252
+Theft,Sunday,1,4084
+Theft,Sunday,2,3635
+Theft,Sunday,3,2551
+Theft,Sunday,4,1434
+Theft,Sunday,5,1122
+Theft,Sunday,6,923
+Theft,Sunday,7,1105
+Theft,Sunday,8,1805
+Theft,Sunday,9,1883
+Theft,Sunday,10,2481
+Theft,Sunday,11,2712
+Theft,Sunday,12,5955
+Theft,Sunday,13,3322
+Theft,Sunday,14,4007
+Theft,Sunday,15,4417
+Theft,Sunday,16,4510
+Theft,Sunday,17,4989
+Theft,Sunday,18,5229
+Theft,Sunday,19,4797
+Theft,Sunday,20,5004
+Theft,Sunday,21,4853
+Theft,Sunday,22,5343
+Theft,Sunday,23,4223
+Burglary,Monday,0,1120
+Burglary,Monday,1,515
+Burglary,Monday,2,608
+Burglary,Monday,3,584
+Burglary,Monday,4,545
+Burglary,Monday,5,534
+Burglary,Monday,6,710
+Burglary,Monday,7,1258
+Burglary,Monday,8,1393
+Burglary,Monday,9,1094
+Burglary,Monday,10,992
+Burglary,Monday,11,838
+Burglary,Monday,12,1441
+Burglary,Monday,13,813
+Burglary,Monday,14,831
+Burglary,Monday,15,758
+Burglary,Monday,16,825
+Burglary,Monday,17,1142
+Burglary,Monday,18,1115
+Burglary,Monday,19,776
+Burglary,Monday,20,657
+Burglary,Monday,21,613
+Burglary,Monday,22,670
+Burglary,Monday,23,553
+Burglary,Tuesday,0,884
+Burglary,Tuesday,1,524
+Burglary,Tuesday,2,541
+Burglary,Tuesday,3,538
+Burglary,Tuesday,4,458
+Burglary,Tuesday,5,452
+Burglary,Tuesday,6,659
+Burglary,Tuesday,7,1226
+Burglary,Tuesday,8,1338
+Burglary,Tuesday,9,1022
+Burglary,Tuesday,10,870
+Burglary,Tuesday,11,794
+Burglary,Tuesday,12,1332
+Burglary,Tuesday,13,756
+Burglary,Tuesday,14,750
+Burglary,Tuesday,15,744
+Burglary,Tuesday,16,793
+Burglary,Tuesday,17,1115
+Burglary,Tuesday,18,1090
+Burglary,Tuesday,19,762
+Burglary,Tuesday,20,678
+Burglary,Tuesday,21,666
+Burglary,Tuesday,22,663
+Burglary,Tuesday,23,560
+Burglary,Wednesday,0,1017
+Burglary,Wednesday,1,498
+Burglary,Wednesday,2,536
+Burglary,Wednesday,3,538
+Burglary,Wednesday,4,487
+Burglary,Wednesday,5,493
+Burglary,Wednesday,6,639
+Burglary,Wednesday,7,1160
+Burglary,Wednesday,8,1340
+Burglary,Wednesday,9,976
+Burglary,Wednesday,10,904
+Burglary,Wednesday,11,780
+Burglary,Wednesday,12,1316
+Burglary,Wednesday,13,720
+Burglary,Wednesday,14,773
+Burglary,Wednesday,15,714
+Burglary,Wednesday,16,877
+Burglary,Wednesday,17,1111
+Burglary,Wednesday,18,1110
+Burglary,Wednesday,19,794
+Burglary,Wednesday,20,716
+Burglary,Wednesday,21,673
+Burglary,Wednesday,22,634
+Burglary,Wednesday,23,575
+Burglary,Thursday,0,1027
+Burglary,Thursday,1,524
+Burglary,Thursday,2,536
+Burglary,Thursday,3,530
+Burglary,Thursday,4,486
+Burglary,Thursday,5,481
+Burglary,Thursday,6,678
+Burglary,Thursday,7,1080
+Burglary,Thursday,8,1245
+Burglary,Thursday,9,998
+Burglary,Thursday,10,890
+Burglary,Thursday,11,795
+Burglary,Thursday,12,1284
+Burglary,Thursday,13,780
+Burglary,Thursday,14,732
+Burglary,Thursday,15,741
+Burglary,Thursday,16,824
+Burglary,Thursday,17,1069
+Burglary,Thursday,18,1069
+Burglary,Thursday,19,786
+Burglary,Thursday,20,754
+Burglary,Thursday,21,671
+Burglary,Thursday,22,701
+Burglary,Thursday,23,551
+Burglary,Friday,0,1075
+Burglary,Friday,1,528
+Burglary,Friday,2,558
+Burglary,Friday,3,628
+Burglary,Friday,4,500
+Burglary,Friday,5,462
+Burglary,Friday,6,626
+Burglary,Friday,7,1122
+Burglary,Friday,8,1260
+Burglary,Friday,9,991
+Burglary,Friday,10,905
+Burglary,Friday,11,840
+Burglary,Friday,12,1446
+Burglary,Friday,13,793
+Burglary,Friday,14,856
+Burglary,Friday,15,951
+Burglary,Friday,16,988
+Burglary,Friday,17,1662
+Burglary,Friday,18,1343
+Burglary,Friday,19,878
+Burglary,Friday,20,825
+Burglary,Friday,21,689
+Burglary,Friday,22,802
+Burglary,Friday,23,628
+Burglary,Saturday,0,1083
+Burglary,Saturday,1,523
+Burglary,Saturday,2,564
+Burglary,Saturday,3,647
+Burglary,Saturday,4,572
+Burglary,Saturday,5,445
+Burglary,Saturday,6,393
+Burglary,Saturday,7,435
+Burglary,Saturday,8,584
+Burglary,Saturday,9,598
+Burglary,Saturday,10,647
+Burglary,Saturday,11,597
+Burglary,Saturday,12,1221
+Burglary,Saturday,13,567
+Burglary,Saturday,14,671
+Burglary,Saturday,15,754
+Burglary,Saturday,16,731
+Burglary,Saturday,17,983
+Burglary,Saturday,18,899
+Burglary,Saturday,19,766
+Burglary,Saturday,20,683
+Burglary,Saturday,21,693
+Burglary,Saturday,22,759
+Burglary,Saturday,23,718
+Burglary,Sunday,0,1062
+Burglary,Sunday,1,576
+Burglary,Sunday,2,657
+Burglary,Sunday,3,683
+Burglary,Sunday,4,583
+Burglary,Sunday,5,496
+Burglary,Sunday,6,401
+Burglary,Sunday,7,360
+Burglary,Sunday,8,469
+Burglary,Sunday,9,454
+Burglary,Sunday,10,597
+Burglary,Sunday,11,498
+Burglary,Sunday,12,1048
+Burglary,Sunday,13,523
+Burglary,Sunday,14,662
+Burglary,Sunday,15,645
+Burglary,Sunday,16,625
+Burglary,Sunday,17,827
+Burglary,Sunday,18,769
+Burglary,Sunday,19,615
+Burglary,Sunday,20,613
+Burglary,Sunday,21,585
+Burglary,Sunday,22,657
+Burglary,Sunday,23,610
+Auto Theft,Monday,0,562
+Auto Theft,Monday,1,285
+Auto Theft,Monday,2,275
+Auto Theft,Monday,3,196
+Auto Theft,Monday,4,165
+Auto Theft,Monday,5,179
+Auto Theft,Monday,6,258
+Auto Theft,Monday,7,349
+Auto Theft,Monday,8,432
+Auto Theft,Monday,9,352
+Auto Theft,Monday,10,370
+Auto Theft,Monday,11,351
+Auto Theft,Monday,12,432
+Auto Theft,Monday,13,302
+Auto Theft,Monday,14,311
+Auto Theft,Monday,15,321
+Auto Theft,Monday,16,390
+Auto Theft,Monday,17,497
+Auto Theft,Monday,18,573
+Auto Theft,Monday,19,451
+Auto Theft,Monday,20,561
+Auto Theft,Monday,21,522
+Auto Theft,Monday,22,656
+Auto Theft,Monday,23,463
+Auto Theft,Tuesday,0,494
+Auto Theft,Tuesday,1,259
+Auto Theft,Tuesday,2,206
+Auto Theft,Tuesday,3,183
+Auto Theft,Tuesday,4,148
+Auto Theft,Tuesday,5,151
+Auto Theft,Tuesday,6,255
+Auto Theft,Tuesday,7,370
+Auto Theft,Tuesday,8,374
+Auto Theft,Tuesday,9,353
+Auto Theft,Tuesday,10,302
+Auto Theft,Tuesday,11,295
+Auto Theft,Tuesday,12,356
+Auto Theft,Tuesday,13,291
+Auto Theft,Tuesday,14,307
+Auto Theft,Tuesday,15,298
+Auto Theft,Tuesday,16,361
+Auto Theft,Tuesday,17,427
+Auto Theft,Tuesday,18,513
+Auto Theft,Tuesday,19,463
+Auto Theft,Tuesday,20,536
+Auto Theft,Tuesday,21,552
+Auto Theft,Tuesday,22,629
+Auto Theft,Tuesday,23,439
+Auto Theft,Wednesday,0,479
+Auto Theft,Wednesday,1,229
+Auto Theft,Wednesday,2,223
+Auto Theft,Wednesday,3,194
+Auto Theft,Wednesday,4,172
+Auto Theft,Wednesday,5,177
+Auto Theft,Wednesday,6,249
+Auto Theft,Wednesday,7,357
+Auto Theft,Wednesday,8,402
+Auto Theft,Wednesday,9,313
+Auto Theft,Wednesday,10,329
+Auto Theft,Wednesday,11,275
+Auto Theft,Wednesday,12,389
+Auto Theft,Wednesday,13,286
+Auto Theft,Wednesday,14,297
+Auto Theft,Wednesday,15,296
+Auto Theft,Wednesday,16,319
+Auto Theft,Wednesday,17,417
+Auto Theft,Wednesday,18,486
+Auto Theft,Wednesday,19,473
+Auto Theft,Wednesday,20,542
+Auto Theft,Wednesday,21,531
+Auto Theft,Wednesday,22,642
+Auto Theft,Wednesday,23,462
+Auto Theft,Thursday,0,469
+Auto Theft,Thursday,1,287
+Auto Theft,Thursday,2,228
+Auto Theft,Thursday,3,200
+Auto Theft,Thursday,4,161
+Auto Theft,Thursday,5,186
+Auto Theft,Thursday,6,240
+Auto Theft,Thursday,7,334
+Auto Theft,Thursday,8,393
+Auto Theft,Thursday,9,350
+Auto Theft,Thursday,10,322
+Auto Theft,Thursday,11,282
+Auto Theft,Thursday,12,413
+Auto Theft,Thursday,13,283
+Auto Theft,Thursday,14,283
+Auto Theft,Thursday,15,345
+Auto Theft,Thursday,16,350
+Auto Theft,Thursday,17,429
+Auto Theft,Thursday,18,497
+Auto Theft,Thursday,19,469
+Auto Theft,Thursday,20,511
+Auto Theft,Thursday,21,524
+Auto Theft,Thursday,22,647
+Auto Theft,Thursday,23,470
+Auto Theft,Friday,0,523
+Auto Theft,Friday,1,272
+Auto Theft,Friday,2,250
+Auto Theft,Friday,3,210
+Auto Theft,Friday,4,173
+Auto Theft,Friday,5,180
+Auto Theft,Friday,6,242
+Auto Theft,Friday,7,341
+Auto Theft,Friday,8,418
+Auto Theft,Friday,9,367
+Auto Theft,Friday,10,350
+Auto Theft,Friday,11,310
+Auto Theft,Friday,12,396
+Auto Theft,Friday,13,306
+Auto Theft,Friday,14,319
+Auto Theft,Friday,15,297
+Auto Theft,Friday,16,358
+Auto Theft,Friday,17,524
+Auto Theft,Friday,18,512
+Auto Theft,Friday,19,471
+Auto Theft,Friday,20,563
+Auto Theft,Friday,21,523
+Auto Theft,Friday,22,643
+Auto Theft,Friday,23,522
+Auto Theft,Saturday,0,535
+Auto Theft,Saturday,1,350
+Auto Theft,Saturday,2,363
+Auto Theft,Saturday,3,265
+Auto Theft,Saturday,4,228
+Auto Theft,Saturday,5,167
+Auto Theft,Saturday,6,212
+Auto Theft,Saturday,7,254
+Auto Theft,Saturday,8,325
+Auto Theft,Saturday,9,298
+Auto Theft,Saturday,10,348
+Auto Theft,Saturday,11,369
+Auto Theft,Saturday,12,462
+Auto Theft,Saturday,13,302
+Auto Theft,Saturday,14,347
+Auto Theft,Saturday,15,348
+Auto Theft,Saturday,16,372
+Auto Theft,Saturday,17,428
+Auto Theft,Saturday,18,487
+Auto Theft,Saturday,19,512
+Auto Theft,Saturday,20,541
+Auto Theft,Saturday,21,575
+Auto Theft,Saturday,22,725
+Auto Theft,Saturday,23,594
+Auto Theft,Sunday,0,628
+Auto Theft,Sunday,1,395
+Auto Theft,Sunday,2,362
+Auto Theft,Sunday,3,299
+Auto Theft,Sunday,4,217
+Auto Theft,Sunday,5,178
+Auto Theft,Sunday,6,160
+Auto Theft,Sunday,7,202
+Auto Theft,Sunday,8,274
+Auto Theft,Sunday,9,317
+Auto Theft,Sunday,10,343
+Auto Theft,Sunday,11,323
+Auto Theft,Sunday,12,415
+Auto Theft,Sunday,13,315
+Auto Theft,Sunday,14,277
+Auto Theft,Sunday,15,348
+Auto Theft,Sunday,16,354
+Auto Theft,Sunday,17,381
+Auto Theft,Sunday,18,472
+Auto Theft,Sunday,19,437
+Auto Theft,Sunday,20,530
+Auto Theft,Sunday,21,558
+Auto Theft,Sunday,22,670
+Auto Theft,Sunday,23,469
+Robbery,Monday,0,213
+Robbery,Monday,1,211
+Robbery,Monday,2,213
+Robbery,Monday,3,144
+Robbery,Monday,4,104
+Robbery,Monday,5,85
+Robbery,Monday,6,84
+Robbery,Monday,7,39
+Robbery,Monday,8,51
+Robbery,Monday,9,83
+Robbery,Monday,10,80
+Robbery,Monday,11,92
+Robbery,Monday,12,86
+Robbery,Monday,13,106
+Robbery,Monday,14,106
+Robbery,Monday,15,122
+Robbery,Monday,16,142
+Robbery,Monday,17,135
+Robbery,Monday,18,156
+Robbery,Monday,19,161
+Robbery,Monday,20,177
+Robbery,Monday,21,210
+Robbery,Monday,22,234
+Robbery,Monday,23,236
+Robbery,Tuesday,0,176
+Robbery,Tuesday,1,131
+Robbery,Tuesday,2,148
+Robbery,Tuesday,3,124
+Robbery,Tuesday,4,97
+Robbery,Tuesday,5,87
+Robbery,Tuesday,6,85
+Robbery,Tuesday,7,55
+Robbery,Tuesday,8,50
+Robbery,Tuesday,9,57
+Robbery,Tuesday,10,60
+Robbery,Tuesday,11,94
+Robbery,Tuesday,12,93
+Robbery,Tuesday,13,97
+Robbery,Tuesday,14,90
+Robbery,Tuesday,15,102
+Robbery,Tuesday,16,121
+Robbery,Tuesday,17,114
+Robbery,Tuesday,18,151
+Robbery,Tuesday,19,142
+Robbery,Tuesday,20,189
+Robbery,Tuesday,21,209
+Robbery,Tuesday,22,224
+Robbery,Tuesday,23,213
+Robbery,Wednesday,0,168
+Robbery,Wednesday,1,164
+Robbery,Wednesday,2,145
+Robbery,Wednesday,3,123
+Robbery,Wednesday,4,85
+Robbery,Wednesday,5,69
+Robbery,Wednesday,6,70
+Robbery,Wednesday,7,41
+Robbery,Wednesday,8,49
+Robbery,Wednesday,9,59
+Robbery,Wednesday,10,75
+Robbery,Wednesday,11,87
+Robbery,Wednesday,12,86
+Robbery,Wednesday,13,99
+Robbery,Wednesday,14,87
+Robbery,Wednesday,15,106
+Robbery,Wednesday,16,149
+Robbery,Wednesday,17,114
+Robbery,Wednesday,18,145
+Robbery,Wednesday,19,154
+Robbery,Wednesday,20,207
+Robbery,Wednesday,21,246
+Robbery,Wednesday,22,243
+Robbery,Wednesday,23,234
+Robbery,Thursday,0,158
+Robbery,Thursday,1,141
+Robbery,Thursday,2,159
+Robbery,Thursday,3,127
+Robbery,Thursday,4,94
+Robbery,Thursday,5,104
+Robbery,Thursday,6,68
+Robbery,Thursday,7,50
+Robbery,Thursday,8,49
+Robbery,Thursday,9,72
+Robbery,Thursday,10,63
+Robbery,Thursday,11,71
+Robbery,Thursday,12,90
+Robbery,Thursday,13,86
+Robbery,Thursday,14,101
+Robbery,Thursday,15,112
+Robbery,Thursday,16,122
+Robbery,Thursday,17,124
+Robbery,Thursday,18,140
+Robbery,Thursday,19,152
+Robbery,Thursday,20,164
+Robbery,Thursday,21,230
+Robbery,Thursday,22,238
+Robbery,Thursday,23,200
+Robbery,Friday,0,174
+Robbery,Friday,1,182
+Robbery,Friday,2,213
+Robbery,Friday,3,145
+Robbery,Friday,4,101
+Robbery,Friday,5,67
+Robbery,Friday,6,57
+Robbery,Friday,7,38
+Robbery,Friday,8,41
+Robbery,Friday,9,67
+Robbery,Friday,10,76
+Robbery,Friday,11,87
+Robbery,Friday,12,88
+Robbery,Friday,13,101
+Robbery,Friday,14,99
+Robbery,Friday,15,115
+Robbery,Friday,16,128
+Robbery,Friday,17,153
+Robbery,Friday,18,138
+Robbery,Friday,19,158
+Robbery,Friday,20,217
+Robbery,Friday,21,243
+Robbery,Friday,22,263
+Robbery,Friday,23,293
+Robbery,Saturday,0,245
+Robbery,Saturday,1,255
+Robbery,Saturday,2,345
+Robbery,Saturday,3,263
+Robbery,Saturday,4,210
+Robbery,Saturday,5,125
+Robbery,Saturday,6,87
+Robbery,Saturday,7,69
+Robbery,Saturday,8,47
+Robbery,Saturday,9,60
+Robbery,Saturday,10,77
+Robbery,Saturday,11,80
+Robbery,Saturday,12,116
+Robbery,Saturday,13,85
+Robbery,Saturday,14,95
+Robbery,Saturday,15,86
+Robbery,Saturday,16,136
+Robbery,Saturday,17,129
+Robbery,Saturday,18,133
+Robbery,Saturday,19,184
+Robbery,Saturday,20,209
+Robbery,Saturday,21,267
+Robbery,Saturday,22,284
+Robbery,Saturday,23,289
+Robbery,Sunday,0,275
+Robbery,Sunday,1,326
+Robbery,Sunday,2,418
+Robbery,Sunday,3,312
+Robbery,Sunday,4,186
+Robbery,Sunday,5,133
+Robbery,Sunday,6,111
+Robbery,Sunday,7,65
+Robbery,Sunday,8,55
+Robbery,Sunday,9,40
+Robbery,Sunday,10,60
+Robbery,Sunday,11,73
+Robbery,Sunday,12,81
+Robbery,Sunday,13,95
+Robbery,Sunday,14,93
+Robbery,Sunday,15,108
+Robbery,Sunday,16,128
+Robbery,Sunday,17,103
+Robbery,Sunday,18,156
+Robbery,Sunday,19,143
+Robbery,Sunday,20,188
+Robbery,Sunday,21,235
+Robbery,Sunday,22,294
+Robbery,Sunday,23,273
