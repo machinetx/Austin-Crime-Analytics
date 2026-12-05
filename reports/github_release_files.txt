@@ -13,7 +13,6 @@ reports/08_final_research_analysis.md
 reports/09_limitations_and_future_work.md
 reports/final_completion_checklist.md
 reports/final_project_report.md
-reports/github_release_audit.md
 reports/github_release_files.txt
 reports/reproduction.md
 reports/resume_project_summary.md

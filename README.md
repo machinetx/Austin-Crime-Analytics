@@ -125,8 +125,6 @@ The three JSON files in `models/` record frozen traditional-model settings for r
 - **Verified locally.** All seven archived-artifact checks passed, including loading 224 saved models and reconciling saved forecasts with the aggregate metrics. An earlier local audit also rebuilt the occurrence panel, features and labels against the archives.
 - **Fresh-environment training.** A full installation and retraining run from source to figures remains unverified. Exact historical reproduction requires the archived APD extract and matching Census ZIPs. A current APD export with a different checksum is a replication dataset.
 
-[Public release audit](reports/github_release_audit.md)
-
 ## Limitations
 
 The target measures reported crime and depends on reporting, record revisions and geographic assignment. Approval of a CBG polygon does not establish the exact city location of an individual incident. The right-censored target and report-date availability proxy are retrospective approximations. Predictive feature importance does not identify causal relationships, and results concern one city and evaluation period. [Limitations and future work](reports/09_limitations_and_future_work.md)
