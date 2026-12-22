@@ -1,0 +1,12 @@
+﻿model,scenario,days,origin,original,common,excluded,missing,target_mismatch
+last_week_naive,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+rolling_4w_average,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+seasonal_naive,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+poisson,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+random_forest,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+xgboost,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+cnn_mse,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+cnn_poisson_nll,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+mlp_mse,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+mlp_poisson_nll,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0
+zero_prediction,A,180,week_start 00:00 America/Chicago (derived),125424,125424,0,0,0

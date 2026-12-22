@@ -1,0 +1,133 @@
+{
+  "config": {
+    "seed": 42,
+    "inner_weeks": 13,
+    "epochs": 8,
+    "patience": 2,
+    "delta": 1e-05,
+    "batch": 4096,
+    "mlp": {
+      "hidden": [
+        64,
+        32
+      ],
+      "embedding": 8,
+      "dropout": 0.1,
+      "learning_rate": 0.001
+    },
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "clip": 5.0,
+    "mixed_precision": false,
+    "scaler": "float64_centered",
+    "deviance_eps": 1e-06,
+    "mlp_features": [
+      "total_lag_1",
+      "theft_lag_1",
+      "burglary_lag_1",
+      "auto_theft_lag_1",
+      "robbery_lag_1",
+      "total_lag_2",
+      "theft_lag_2",
+      "burglary_lag_2",
+      "auto_theft_lag_2",
+      "robbery_lag_2",
+      "total_lag_4",
+      "theft_lag_4",
+      "burglary_lag_4",
+      "auto_theft_lag_4",
+      "robbery_lag_4",
+      "total_lag_8",
+      "theft_lag_8",
+      "burglary_lag_8",
+      "auto_theft_lag_8",
+      "robbery_lag_8",
+      "total_lag_13",
+      "theft_lag_13",
+      "burglary_lag_13",
+      "auto_theft_lag_13",
+      "robbery_lag_13",
+      "total_lag_26",
+      "theft_lag_26",
+      "burglary_lag_26",
+      "auto_theft_lag_26",
+      "robbery_lag_26",
+      "total_lag_52",
+      "theft_lag_52",
+      "burglary_lag_52",
+      "auto_theft_lag_52",
+      "robbery_lag_52",
+      "total_rolling_mean_4",
+      "total_rolling_std_4",
+      "total_rolling_mean_8",
+      "total_rolling_std_8",
+      "total_rolling_mean_13",
+      "total_rolling_std_13",
+      "total_rolling_mean_52",
+      "total_rolling_std_52",
+      "calendar_year",
+      "calendar_month",
+      "iso_week",
+      "week_of_year_sin",
+      "week_of_year_cos"
+    ],
+    "arms": [
+      {
+        "name": "arm_a_mse_mae",
+        "label": "Arm A (MSE+MAE)",
+        "loss": "mse",
+        "es_metric": "mae"
+      },
+      {
+        "name": "arm_b_mse_mse",
+        "label": "Arm B (MSE+MSE)",
+        "loss": "mse",
+        "es_metric": "mse"
+      },
+      {
+        "name": "arm_c_mse_dev",
+        "label": "Arm C (MSE+Dev)",
+        "loss": "mse",
+        "es_metric": "poisson_deviance"
+      },
+      {
+        "name": "arm_d_pois_mae",
+        "label": "Arm D (Pois+MAE)",
+        "loss": "poisson_nll",
+        "es_metric": "mae"
+      },
+      {
+        "name": "arm_e_pois_pois",
+        "label": "Arm E (Pois+Pois)",
+        "loss": "poisson_nll",
+        "es_metric": "poisson_nll"
+      },
+      {
+        "name": "arm_f_l1_mae",
+        "label": "Arm F (L1+MAE)",
+        "loss": "l1",
+        "es_metric": "mae"
+      }
+    ],
+    "version": "8D.1"
+  },
+  "environment": {
+    "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+    "os": "Windows-11-10.0.26300-SP0",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "cuda": "12.8",
+    "total_gpu_mb": 12226.5625,
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.3",
+      "sklearn": "1.7.2",
+      "scipy": "1.16.3",
+      "xgboost": "3.3.0",
+      "torch": "2.11.0+cu128",
+      "pyarrow": "21.0.0",
+      "joblib": "1.5.2",
+      "psutil": "7.0.0"
+    }
+  },
+  "version": "8D-d5bb050adf6ea297"
+}

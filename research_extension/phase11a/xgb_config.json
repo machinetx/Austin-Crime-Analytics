@@ -1,0 +1,9 @@
+{
+  "n_estimators": 120,
+  "max_depth": 4,
+  "learning_rate": 0.08,
+  "objective": "count:poisson",
+  "tree_method": "hist",
+  "n_jobs": 6,
+  "random_state": 42
+}

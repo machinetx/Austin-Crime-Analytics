@@ -1,0 +1,500 @@
+{
+  "phase": "13",
+  "status": "FROZEN_BLIND_SEALED",
+  "frozen_utc": "2026-12-22T04:41:59+00:00",
+  "methodology": "Pre-registered Out-of-Time Quarterly Expanding Window (A/180, zero post-freeze tuning)",
+  "scenario": "A",
+  "n_cbg": 603,
+  "maturity_days": 180,
+  "ready_weeks": 27,
+  "timezone": "America/Chicago",
+  "delay_and_rho_rolling_weeks": 156,
+  "oof_dispersion_rolling_weeks": 52,
+  "inner_val_weeks": 13,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "raw_metadata_audit": {
+    "raw_csv_name": "Crime_Reports_20261203.csv",
+    "raw_total_rows": 2689561,
+    "min_occurred_date": "2003-01-01",
+    "max_occurred_date": "2026-11-28",
+    "min_report_date": "2002-11-29",
+    "max_report_date": "2026-11-29",
+    "coverage_through": "2026-11-28",
+    "daily_report_gaps_2003_to_cap": 0,
+    "daily_occurred_gaps_2003_to_cap": 0
+  },
+  "bridge_2020_2024H1_audit": {
+    "bridge_start": "2020-01-06",
+    "bridge_end": "2024-06-24",
+    "bridge_n_weeks": 234,
+    "bridge_n_rows": 141102,
+    "n_cbg": 603,
+    "contiguous_7d_steps": true,
+    "connects_val_end_to_blind_start": true
+  },
+  "blind_schedule": {
+    "blind_start_week": "2024-07-01",
+    "blind_end_week": "2026-05-25",
+    "last_week_maturity_end": "2026-11-27",
+    "last_week_usable_local": "2026-11-28 00:00:00-06:00",
+    "next_excluded_week": "2026-06-01",
+    "total_weeks": 100,
+    "total_quarters": 8,
+    "complete_quarters_count": 7,
+    "complete_quarters_weeks": 92,
+    "complete_quarters_rows": 55476,
+    "total_rows": 60300,
+    "quarters": [
+      {
+        "quarter": "2024Q3",
+        "start_week": "2024-07-01",
+        "end_week": "2024-09-30",
+        "n_weeks": 14,
+        "n_rows": 8442,
+        "complete_quarter": true,
+        "full_quarter_mondays": 14,
+        "as_of": "2024-07-01",
+        "last_mature_train_week": "2023-12-25",
+        "last_mature_usable_local": "2024-06-29 00:00:00-05:00",
+        "oof_52_start": "2023-01-02",
+        "oof_52_end": "2023-12-25",
+        "delay_156_start": "2021-01-04",
+        "delay_156_end": "2023-12-25",
+        "inner_val_13_start": "2023-10-02",
+        "inner_val_13_end": "2023-12-25",
+        "inner_tr_last_week": "2023-03-27"
+      },
+      {
+        "quarter": "2024Q4",
+        "start_week": "2024-10-07",
+        "end_week": "2024-12-30",
+        "n_weeks": 13,
+        "n_rows": 7839,
+        "complete_quarter": true,
+        "full_quarter_mondays": 13,
+        "as_of": "2024-10-07",
+        "last_mature_train_week": "2024-04-01",
+        "last_mature_usable_local": "2024-10-05 00:00:00-05:00",
+        "oof_52_start": "2023-04-10",
+        "oof_52_end": "2024-04-01",
+        "delay_156_start": "2021-04-12",
+        "delay_156_end": "2024-04-01",
+        "inner_val_13_start": "2024-01-08",
+        "inner_val_13_end": "2024-04-01",
+        "inner_tr_last_week": "2023-07-03"
+      },
+      {
+        "quarter": "2025Q1",
+        "start_week": "2025-01-06",
+        "end_week": "2025-03-31",
+        "n_weeks": 13,
+        "n_rows": 7839,
+        "complete_quarter": true,
+        "full_quarter_mondays": 13,
+        "as_of": "2025-01-06",
+        "last_mature_train_week": "2024-07-01",
+        "last_mature_usable_local": "2025-01-04 00:00:00-06:00",
+        "oof_52_start": "2023-07-10",
+        "oof_52_end": "2024-07-01",
+        "delay_156_start": "2021-07-12",
+        "delay_156_end": "2024-07-01",
+        "inner_val_13_start": "2024-04-08",
+        "inner_val_13_end": "2024-07-01",
+        "inner_tr_last_week": "2023-10-02"
+      },
+      {
+        "quarter": "2025Q2",
+        "start_week": "2025-04-07",
+        "end_week": "2025-06-30",
+        "n_weeks": 13,
+        "n_rows": 7839,
+        "complete_quarter": true,
+        "full_quarter_mondays": 13,
+        "as_of": "2025-04-07",
+        "last_mature_train_week": "2024-09-30",
+        "last_mature_usable_local": "2025-04-05 00:00:00-05:00",
+        "oof_52_start": "2023-10-09",
+        "oof_52_end": "2024-09-30",
+        "delay_156_start": "2021-10-11",
+        "delay_156_end": "2024-09-30",
+        "inner_val_13_start": "2024-07-08",
+        "inner_val_13_end": "2024-09-30",
+        "inner_tr_last_week": "2024-01-01"
+      },
+      {
+        "quarter": "2025Q3",
+        "start_week": "2025-07-07",
+        "end_week": "2025-09-29",
+        "n_weeks": 13,
+        "n_rows": 7839,
+        "complete_quarter": true,
+        "full_quarter_mondays": 13,
+        "as_of": "2025-07-07",
+        "last_mature_train_week": "2024-12-30",
+        "last_mature_usable_local": "2025-07-05 00:00:00-05:00",
+        "oof_52_start": "2024-01-08",
+        "oof_52_end": "2024-12-30",
+        "delay_156_start": "2022-01-10",
+        "delay_156_end": "2024-12-30",
+        "inner_val_13_start": "2024-10-07",
+        "inner_val_13_end": "2024-12-30",
+        "inner_tr_last_week": "2024-04-01"
+      },
+      {
+        "quarter": "2025Q4",
+        "start_week": "2025-10-06",
+        "end_week": "2025-12-29",
+        "n_weeks": 13,
+        "n_rows": 7839,
+        "complete_quarter": true,
+        "full_quarter_mondays": 13,
+        "as_of": "2025-10-06",
+        "last_mature_train_week": "2025-03-31",
+        "last_mature_usable_local": "2025-10-04 00:00:00-05:00",
+        "oof_52_start": "2024-04-08",
+        "oof_52_end": "2025-03-31",
+        "delay_156_start": "2022-04-11",
+        "delay_156_end": "2025-03-31",
+        "inner_val_13_start": "2025-01-06",
+        "inner_val_13_end": "2025-03-31",
+        "inner_tr_last_week": "2024-07-01"
+      },
+      {
+        "quarter": "2026Q1",
+        "start_week": "2026-01-05",
+        "end_week": "2026-03-30",
+        "n_weeks": 13,
+        "n_rows": 7839,
+        "complete_quarter": true,
+        "full_quarter_mondays": 13,
+        "as_of": "2026-01-05",
+        "last_mature_train_week": "2025-06-30",
+        "last_mature_usable_local": "2026-01-03 00:00:00-06:00",
+        "oof_52_start": "2024-07-08",
+        "oof_52_end": "2025-06-30",
+        "delay_156_start": "2022-07-11",
+        "delay_156_end": "2025-06-30",
+        "inner_val_13_start": "2025-04-07",
+        "inner_val_13_end": "2025-06-30",
+        "inner_tr_last_week": "2024-09-30"
+      },
+      {
+        "quarter": "2026Q2",
+        "start_week": "2026-04-06",
+        "end_week": "2026-05-25",
+        "n_weeks": 8,
+        "n_rows": 4824,
+        "complete_quarter": false,
+        "full_quarter_mondays": 13,
+        "as_of": "2026-04-06",
+        "last_mature_train_week": "2025-09-29",
+        "last_mature_usable_local": "2026-04-04 00:00:00-05:00",
+        "oof_52_start": "2024-10-07",
+        "oof_52_end": "2025-09-29",
+        "delay_156_start": "2022-10-10",
+        "delay_156_end": "2025-09-29",
+        "inner_val_13_start": "2025-07-07",
+        "inner_val_13_end": "2025-09-29",
+        "inner_tr_last_week": "2024-12-30"
+      }
+    ]
+  },
+  "frozen_models": {
+    "R0": {
+      "label": "XGB-Poisson + Global NB (B0_Global)",
+      "source_phase": "Phase 9 / 10A / 10B (B)",
+      "distribution": "single_nb2",
+      "seeds": [
+        42
+      ],
+      "features": "S0(53) + S1(W_dist_decay, 13) + M1(9) = 75",
+      "mean_spec": "XGBRegressor(count:poisson, n_estimators=120, max_depth=4, lr=0.08, hist, seed=42)",
+      "disp_spec": "Profile MLE global alpha_q on trailing 52 mature OOF weeks"
+    },
+    "R1": {
+      "label": "XGB-Linear NB (Phase 10B D)",
+      "source_phase": "Phase 10B (D)",
+      "distribution": "single_nb2",
+      "seeds": [
+        0
+      ],
+      "features": "Mean: R0 (75); Disp: log1p-scaled [mu, roll_mean(4,13,52), roll_std(4,13,52), zero52, sin/cos, S1, M1] = 32",
+      "mean_spec": "Frozen R0 mean",
+      "disp_spec": "L-BFGS-B linear Softplus dispersion head (ridge=1e-4) on trailing 52 mature OOF weeks"
+    },
+    "R2": {
+      "label": "XGB-Dynamic NB E3 (3-seed exact mixture)",
+      "source_phase": "Phase 10B (E3)",
+      "distribution": "mixture_3seed_nb2",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "features": "Mean: R0 (75); Disp: [mu, roll_mean(4,13,52), roll_std(4,13,52), zero52, sin/cos] = 10",
+      "mean_spec": "Frozen R0 mean",
+      "disp_spec": "3-seed 16-unit SiLU MLP dispersion head (20 epochs, lr=0.01, wd=0.01, batch=4096) on trailing 52 mature OOF weeks; exact 3-seed equal-weight mixture"
+    },
+    "R3": {
+      "label": "XGB F4 + B0_NB2",
+      "source_phase": "Phase 11A (F4) / 11B (B0_NB2_F4)",
+      "distribution": "single_nb2",
+      "seeds": [
+        42
+      ],
+      "features": "F0(75) + eb_F2(65) + unc(18) = 158 (delay CDF D1_strat trailing 156 mature weeks)",
+      "mean_spec": "Custom NB2-objective XGB (120 rounds, max_depth=4, lr=0.08, hist, seed=42) on mature rows",
+      "disp_spec": "Frozen R0 global alpha_q"
+    },
+    "R4": {
+      "label": "XGB F4 + B5",
+      "source_phase": "Phase 11A (F4) / 11B (B5_F4)",
+      "distribution": "single_nb2",
+      "seeds": [
+        42
+      ],
+      "features": "F4 (158) + 26 immature weeks (lag 1..26, R < as_of, D1_strat & rho_q trailing 156 mature weeks)",
+      "mean_spec": "Custom NB2-objective XGB with base_margin=log(p_hat) and closed-form Beta-Binomial moment-matching alpha_eff = alpha + (1+alpha)*rho*(1-p)/p; predict with base_margin=0",
+      "disp_spec": "Frozen R0 global alpha_q"
+    },
+    "R5": {
+      "label": "ST-GNN G4 (3-seed exact mixture)",
+      "source_phase": "Phase 12 (G4)",
+      "distribution": "mixture_3seed_nb2",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "features": "L=13 as-of 5ch sequence + 10 non-spatial local cols + 9 E3-style disp cols + Queen graph + Haversine d_ij + 52w shrinkage Pearson s_ij",
+      "mean_spec": "AdaptiveSTGNN(G4): GRU(32)+Emb(8)+d_model(48)+4-head Dist/Sim Attn+Adaptive Gate+Anti-drift NB2 Dual-Head (batch_weeks=64, max_ep=40, pat=6, lr=1.5e-3, wd=1e-2/5e-2)",
+      "disp_spec": "Anti-drift local dispersion head anchored at log(alpha_q); exact 3-seed equal-weight mixture"
+    },
+    "R6": {
+      "label": "R2 + R5 Fixed Exact Probability Mixture",
+      "source_phase": "Phase 13 (Frozen on 2017-2019 validation)",
+      "distribution": "mixture_6comp_nb2",
+      "seeds": [
+        42,
+        123,
+        2026
+      ],
+      "features": "Exact predictive distribution fusion: P_mix(y) = w* P_E3(y) + (1 - w*) P_G4(y)",
+      "mean_spec": "Analytical mixture mean: mu_mix = w* mu_1 + (1 - w*) mu_2",
+      "disp_spec": "Exact mixture PMF/CDF (NO single-NB2 moment collapse); Var = w* sigma_1^2 + (1-w*) sigma_2^2 + w*(1-w*)(mu_1 - mu_2)^2"
+    }
+  },
+  "r6_mixture_freeze": {
+    "formula": "P_mix(Y=y) = w* P_E3(Y=y) + (1 - w*) P_G4(Y=y); exact 6-component NB2 mixture (no single-NB2 moment collapse)",
+    "fitted_on": "validation_2017_2019 (N=94,671, strictly zero blind-test access)",
+    "w_star": 0.5055228446100509,
+    "one_minus_w_star": 0.4944771553899491,
+    "val_nll_r6": 1.162656731119229,
+    "val_nll_r2_exact_mix": 1.1639770349029026,
+    "val_nll_r5_exact_mix": 1.1652147013061593,
+    "val_nll_gain_vs_r2": -0.0013203037836735376,
+    "val_nll_gain_vs_r5": -0.0025579701869302696,
+    "grid_nll_profile": {
+      "0.0": 1.165215,
+      "0.1": 1.163489,
+      "0.2": 1.163114,
+      "0.3": 1.16286,
+      "0.4": 1.16271,
+      "0.5": 1.162657,
+      "0.6": 1.162699,
+      "0.7": 1.162836,
+      "0.8": 1.163072,
+      "0.9": 1.163414,
+      "1.0": 1.163977
+    }
+  },
+  "historical_validation_summary": {
+    "R0": {
+      "mean_nll": 1.170338,
+      "discrete_rps": 0.516628,
+      "rmse": 1.394787,
+      "mae": 0.809381,
+      "poisson_deviance": 1.186718,
+      "mean_bias": -0.009085,
+      "zero_bias": -0.015844,
+      "pit_ks": 0.015271,
+      "cov90": 0.969927,
+      "seed_mean_nll_ref": null
+    },
+    "R1": {
+      "mean_nll": 1.165847,
+      "discrete_rps": 0.515272,
+      "rmse": 1.394787,
+      "mae": 0.809381,
+      "poisson_deviance": 1.186718,
+      "mean_bias": -0.009085,
+      "zero_bias": 0.004272,
+      "pit_ks": 0.007911,
+      "cov90": 0.972811,
+      "seed_mean_nll_ref": null
+    },
+    "R2": {
+      "mean_nll": 1.163977,
+      "discrete_rps": 0.514575,
+      "rmse": 1.394787,
+      "mae": 0.809381,
+      "poisson_deviance": 1.186718,
+      "mean_bias": -0.009085,
+      "zero_bias": -0.002824,
+      "pit_ks": 0.006017,
+      "cov90": 0.971332,
+      "seed_mean_nll_ref": 1.164067
+    },
+    "R3": {
+      "mean_nll": 1.167173,
+      "discrete_rps": 0.514946,
+      "rmse": 1.410632,
+      "mae": 0.803088,
+      "poisson_deviance": 1.181503,
+      "mean_bias": -0.009374,
+      "zero_bias": -0.008689,
+      "pit_ks": 0.010604,
+      "cov90": 0.96867,
+      "seed_mean_nll_ref": null
+    },
+    "R4": {
+      "mean_nll": 1.167228,
+      "discrete_rps": 0.515014,
+      "rmse": 1.416645,
+      "mae": 0.803365,
+      "poisson_deviance": 1.182369,
+      "mean_bias": -0.007746,
+      "zero_bias": -0.008993,
+      "pit_ks": 0.010843,
+      "cov90": 0.968892,
+      "seed_mean_nll_ref": null
+    },
+    "R5": {
+      "mean_nll": 1.165215,
+      "discrete_rps": 0.516814,
+      "rmse": 1.461128,
+      "mae": 0.806374,
+      "poisson_deviance": 1.202295,
+      "mean_bias": -0.005946,
+      "zero_bias": 0.011324,
+      "pit_ks": 0.008424,
+      "cov90": 0.970772,
+      "seed_mean_nll_ref": 1.166409
+    },
+    "R6": {
+      "mean_nll": 1.162657,
+      "discrete_rps": 0.51453,
+      "rmse": 1.421193,
+      "mae": 0.806674,
+      "poisson_deviance": 1.188301,
+      "mean_bias": -0.007533,
+      "zero_bias": 0.004172,
+      "pit_ks": 0.005232,
+      "cov90": 0.971607,
+      "seed_mean_nll_ref": null
+    },
+    "FourWeekMean": {
+      "mean_nll": null,
+      "discrete_rps": null,
+      "rmse": 1.595002,
+      "mae": 0.839787,
+      "poisson_deviance": 2.838696,
+      "mean_bias": -0.089933,
+      "zero_bias": null,
+      "pit_ks": null,
+      "cov90": null,
+      "seed_mean_nll_ref": null
+    }
+  },
+  "primary_hypothesis_tests": [
+    {
+      "name": "R2_vs_R0",
+      "candidate": "R2",
+      "reference": "R0",
+      "tier": "primary"
+    },
+    {
+      "name": "R2_vs_R1",
+      "candidate": "R2",
+      "reference": "R1",
+      "tier": "primary"
+    },
+    {
+      "name": "R4_vs_R3",
+      "candidate": "R4",
+      "reference": "R3",
+      "tier": "primary"
+    },
+    {
+      "name": "R5_vs_R0",
+      "candidate": "R5",
+      "reference": "R0",
+      "tier": "primary"
+    },
+    {
+      "name": "R6_vs_R2",
+      "candidate": "R6",
+      "reference": "R2",
+      "tier": "primary"
+    },
+    {
+      "name": "R6_vs_R5",
+      "candidate": "R6",
+      "reference": "R5",
+      "tier": "primary"
+    },
+    {
+      "name": "R5_vs_R2",
+      "candidate": "R5",
+      "reference": "R2",
+      "tier": "secondary"
+    },
+    {
+      "name": "R3_vs_R0",
+      "candidate": "R3",
+      "reference": "R0",
+      "tier": "secondary"
+    },
+    {
+      "name": "R4_vs_R0",
+      "candidate": "R4",
+      "reference": "R0",
+      "tier": "secondary"
+    },
+    {
+      "name": "R6_vs_R0",
+      "candidate": "R6",
+      "reference": "R0",
+      "tier": "secondary"
+    }
+  ],
+  "bootstrap_protocol": {
+    "paired": true,
+    "unit": "whole_week",
+    "primary_block_weeks": 13,
+    "sensitivity_block_weeks": [
+      4,
+      26
+    ],
+    "draws": 5000,
+    "interval": "percentile_95",
+    "seed": 42
+  },
+  "report_rigor_caveats": [
+    "Real geographic topology (G4 vs G5 rewired control) demonstrates predictive value of neighborhood adjacency rather than causal proof of spatial crime transmission.",
+    "Isolated degree-0 CBGs exhibiting adaptive gate g=1.0 is a deterministic code-fallback correctness verification (has_nbr mask), not an empirically learned behavior."
+  ],
+  "estimated_unseal_runtime_minutes": {
+    "hardware": "NVIDIA RTX 5070 Ti Laptop (12 GiB) + Ryzen 9 7845HX (6 threads)",
+    "data_and_features": "0.3 - 0.5 min",
+    "r0_r1_r2_tabular_and_disp": "0.8 - 1.2 min",
+    "r3_r4_f4_and_b5": "1.4 - 1.8 min",
+    "r5_stgnn_g4_8q_3seeds": "7.5 - 9.5 min (24 runs x ~20s)",
+    "r6_mixture_and_bootstrap_and_plots": "0.4 - 0.6 min",
+    "total_estimated_minutes": "10.5 - 13.5 min"
+  }
+}

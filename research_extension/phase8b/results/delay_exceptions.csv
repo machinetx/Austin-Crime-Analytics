@@ -1,0 +1,9 @@
+year,crime,negative,size,min,max
+2017,Burglary,False,5,367,1739
+2017,Robbery,False,1,1297,1297
+2017,Theft,False,41,366,2007
+2018,Burglary,False,10,366,1461
+2018,Theft,False,90,366,2268
+2019,Auto Theft,False,7,389,788
+2019,Burglary,False,7,366,1788
+2019,Theft,False,61,366,1793

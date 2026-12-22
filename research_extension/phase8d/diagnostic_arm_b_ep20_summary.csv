@@ -1,0 +1,2 @@
+model,n,mae,rmse,deviance,bias,calibration_ratio,avg_best_epoch,avg_stop_epoch,avg_val_bias_at_best,avg_recency_gap_weeks,avg_recent52_shift_a_minus_tr,total_seconds
+diag_b_mse_mse_ep20,94671,0.8060448600928254,1.4166568428123365,1.2022907043863555,-0.05513249626999197,1.0560757389679147,12.083333333333334,15.75,-0.02882188560962538,39.0,-0.01857167155674619,118.81030780007131

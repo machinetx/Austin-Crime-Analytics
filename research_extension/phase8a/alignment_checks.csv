@@ -1,0 +1,6 @@
+model,n,unique_weeks,geoids,excluded,duplicates,target_mismatch
+mse_corrected,94671,157,603,0,0,0
+mse_legacy,94671,157,603,0,0,0
+poisson,94671,157,603,0,0,0
+poisson_corrected,94671,157,603,0,0,0
+xgboost,94671,157,603,0,0,0

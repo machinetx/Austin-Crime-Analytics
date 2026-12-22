@@ -1,0 +1,31 @@
+version: "7.5"
+source: "../犯罪时空分析"
+snapshot_sha256: ead3d7468e226fe900b30a88d3f7a076baf7f1cbaed3c8c4f4a39212bfaaaf8d
+primary: [A, 180]
+secondary: [[B, 180], [A, 365]]
+audit_only_days: [90]
+origin: Monday 00:00 America/Chicago
+target: "Theft, Burglary, Auto Theft, Robbery occurring Monday-Sunday, valid report by Sunday + maturity days inclusive"
+availability: "occurred <= reported < origin; lag and rolling use completed weeks only"
+features: results/metrics/phase4_configuration.json
+geometry: "2020 TIGER/Line, A representative point inside Austin, B positive intersection area"
+initial_train: ["2004-01-05", "2016-06-27"]
+validation: ["2017-01-02", "2019-12-30"]
+existing_comparison_set: ["2020-07-06", "2024-06-24"]
+schedule: "expanding, first observed Monday per quarter; gap unscored; maturity end + 1 local day <= fit"
+legacy_validation_fit: "2017-01-02"
+prospective_candidate: ["2024-07-01", "2025-11-17"]
+prospective_status: "quarantined pending provenance and prior-use review"
+delay_exception: "partial counts only as observed by fit; no later backfill; same mature scoring targets"
+sample: "fixed eligible CBG x complete Monday, complete history, observed mature label; require common keys and targets"
+primary_metrics: [MAE, RMSE, mean_poisson_deviance]
+secondary_metrics: [mean_prediction_minus_target, relative_error_reduction, macro_hit, micro_hit, macro_lift, micro_lift]
+epsilon_deviance_only: 0.000001
+coverage_percent: [5, 10, 20]
+ranking: "prediction descending, GEOID ascending, ceil; reverse GEOID sensitivity; exclude zero-case weeks"
+baselines: [zero_prediction, last_week_naive, rolling_4w_average, seasonal_naive, poisson, random_forest, xgboost, mlp_mse, mlp_poisson_nll, cnn_mse, cnn_poisson_nll]
+seed: 42
+selection: "validation MAE then candidate order; early stopping validation only, freeze by 2020-07-06; A180 choices reused"
+backtest: "2017Q1-2019Q4 quarterly expanding; fixed ex ante configurations or nested mature pre-fit selection only"
+bootstrap: {paired: true, unit: whole_week, moving_block_weeks: 13, sensitivity: [4, 26], draws: 5000, interval: percentile_95, seed: 42}
+budget: {max_candidates_per_family: 4, max_epochs: 8, patience: 2, cpu_threads: 6, gpu: 1, max_hours_per_family: 24, quarterly_fits_per_comparison_scenario: 16}

@@ -1,0 +1,12 @@
+﻿{
+ "scenario":"A", "maturity":[180,365], "origin":"Monday local 00:00", "refit":"expanding quarterly",
+ "start":"2004-01-05","validation":["2017-01-02","2019-12-30"],
+ "primary":"D1/P1/A1 N3 vs raw Lag1 then F3 vs F0",
+ "tests":"RMSE (N3), Poisson deviance then RMSE (F3), percentile 95%, practical 0.5% relative",
+ "secondary":["lag2","lag4","lag8","lag13","rolling4","rolling13","rolling52","D0","D2","D3","P0","P2","E3","365"],
+ "fixed":"D1 type x weekday x prior intensity, 100 pseudo-events, 156 mature weeks; CBG type/day composition last 104 mature weeks plus 25 pooled events; CBG mean 104 weeks plus 4 city weeks, P1 month of year factors; A1 past P1 residual moments",
+ "macro":"rebuild Phase 9 S1 & M1 from corrected lag and rolling counts", "arms":["F0","F1","F2","F3","F4","Oracle"],
+ "xgb":"Phase 9 fixed count:poisson parameters, CPU threads <=6", "seed":42,
+ "blocks":[13,4,26],"draws":5000,"sim_repeats":30000,"sim_seed":42,
+ "scoring":"Distributions only on EB lag counts, downstream point metrics only"
+}

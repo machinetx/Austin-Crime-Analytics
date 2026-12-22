@@ -1,0 +1,15 @@
+﻿{
+  "scenario":"A180", "start":"2004-01-05","validation":["2017-01-02","2019-12-30"],
+  "refit":"quarterly expanding, usable_from <= quarter first Monday", "calibration_weeks":52,
+  "seeds":[42,123,2026], "batch":4096, "epochs":20,"patience":5,"min_delta":0.00001,
+  "optimizer":"AdamW","lr":0.001,"weight_decay":0.01,"clip":5,"epsilon":0.000001,
+  "encoder":[64,32],"dropout":0.1,"embedding":8,"inner_weeks":13,
+  "fixed_epochs":20,"fixed_lr":0.01,"fixed_hidden":16,"linear_ridge":0.0001,"group_min_n":500,
+  "fixed_sets":{"E0":"mean","E1":"mean+intensity","E2":"mean+volatility","E3":"mean+intensity+volatility+zero+calendar","E4":"E3+spatial","E":"E4+macro","D":"as E"},
+  "stages":"F Poisson, G global, H joint. J frozen encoder and mean after F, I fine-tune after J",
+  "freeze_epochs":4,"tune_epochs":5,"tune_lr":0.0002,
+  "primary":"E-B paired seed-mean scores, 13 weeks, NLL then RPS gatekeeping, 95% percentile",
+  "secondary":["B-A","C-B","D-B","E-D","G-F","H-G","I-H","H-E","I-J","H-B","I-B","J-F","E-C","E1-E0","E2-E0","E3-E1","E4-E3","E-E4"],
+  "bootstrap_seed":42,"draws":5000,"blocks":[13,4,26],"practical_relative_percent":0.5,
+  "tail":"actual >= 5 and >= 10 diagnostic only","ensemble":"equal-weight mixture per model"
+}
